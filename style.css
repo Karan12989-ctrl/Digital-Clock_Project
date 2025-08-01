@@ -1,73 +1,55 @@
-* {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-  font-family: 'Open Sans', sans-serif;
-}
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@600&display=swap');
 
 body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e1e2f, #12121a);
   display: flex;
   justify-content: center;
   align-items: center;
-  min-height: 100vh;
-  background: #060a1f;
+  font-family: 'Orbitron', sans-serif;
+  color: #00ffff;
+}
+
+#clock {
+  background: rgba(0, 0, 0, 0.7);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 255, 255, 0.5);
+  text-align: center;
+  transition: 0.3s ease;
+}
+
+#clock:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 50px rgba(0, 255, 255, 0.7);
 }
 
 #clock h2 {
-  position: relative;
-  display: block;
-  color: #fff;
-  text-align: center;
-  margin: 10px 0;
-  font-weight: 700;
-  text-transform: uppercase;
-  letter-spacing: 0.4em;
-  font-size: 0.8em;
+  font-size: 24px;
+  margin-bottom: 20px;
+  color: #ffffff;
+  text-shadow: 0 0 10px #00ffff;
 }
 
-#clock #time {
+#time {
   display: flex;
-}
-
-#clock #time div {
-  position: relative;
-  margin: 0 5px;
-  -webkit-box-reflect: below 1px linear-gradient(transparent, #0004);
-}
-
-#clock #time div span {
-  position: relative;
-  display: block;
-  width: 100px;
-  height: 80px;
-  background: #2196f3;
-  color: #fff;
-  font-weight: 300;
-  display: flex;
+  gap: 20px;
   justify-content: center;
-  align-items: center;
-  font-size: 3em;
-  z-index: 10;
-  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.2);
+  flex-wrap: wrap;
 }
 
-#clock #time div span:nth-child(2) {
-  height: 30px;
-  font-size: 0.7em;
-  letter-spacing: 0.2em;
-  font-weight: 500;
-  z-index: 9;
-  box-shadow: none;
-  background: #1271d6;
-  text-transform: uppercase;
+#time div {
+  font-size: 36px;
+  background: rgba(0, 255, 255, 0.1);
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: inset 0 0 10px rgba(0, 255, 255, 0.3);
 }
 
-#clock #time div:nth-child(1) span {
-  background:  #2201f9;
-}
-#clock #time div:nth-child(2) span {
-  background: #2201f9;
-}
-#clock #time div:nth-child(3) span {
-  background: #f30202;
+#time span:first-child {
+  font-weight: bold;
+  font-size: 48px;
+  display: block;
 }
